@@ -1,0 +1,339 @@
+/* Ionic Variables and Theming. For more info, please see:
+http://ionicframework.com/docs/theming/ */
+
+/** Ionic CSS Variables **/
+:root {
+  /* Primary Colors */
+  --ion-color-primary: #1976d2;
+  --ion-color-primary-rgb: 25, 118, 210;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #1565c0;
+  --ion-color-primary-tint: #42a5f5;
+
+  /* Secondary Colors */
+  --ion-color-secondary: #7b1fa2;
+  --ion-color-secondary-rgb: 123, 31, 162;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #6a1b9a;
+  --ion-color-secondary-tint: #9c27b0;
+
+  /* Tertiary Colors */
+  --ion-color-tertiary: #4caf50;
+  --ion-color-tertiary-rgb: 76, 175, 80;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #388e3c;
+  --ion-color-tertiary-tint: #66bb6a;
+
+  /* Success */
+  --ion-color-success: #4caf50;
+  --ion-color-success-rgb: 76, 175, 80;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #388e3c;
+  --ion-color-success-tint: #66bb6a;
+
+  /* Warning */
+  --ion-color-warning: #ff9800;
+  --ion-color-warning-rgb: 255, 152, 0;
+  --ion-color-warning-contrast: #ffffff;
+  --ion-color-warning-contrast-rgb: 255, 255, 255;
+  --ion-color-warning-shade: #f57c00;
+  --ion-color-warning-tint: #ffb74d;
+
+  /* Danger */
+  --ion-color-danger: #f44336;
+  --ion-color-danger-rgb: 244, 67, 54;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #d32f2f;
+  --ion-color-danger-tint: #ef5350;
+
+  /* Dark */
+  --ion-color-dark: #212121;
+  --ion-color-dark-rgb: 33, 33, 33;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e1e1e;
+  --ion-color-dark-tint: #383838;
+
+  /* Medium */
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /* Light */
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  /* Fonts */
+  --ion-font-family: 'Roboto', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  
+  /* Border radius */
+  --ion-border-radius: 12px;
+  
+  /* Shadows */
+  --ion-box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Tab Bar Styling */
+.modern-tab-bar {
+  --background: rgba(255, 255, 255, 0.95);
+  --color: #666;
+  --color-selected: #1976d2;
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.modern-tab-bar ion-tab-button {
+  --color: #666;
+  --color-selected: #1976d2;
+  --background: transparent;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.modern-tab-bar ion-tab-button.tab-selected {
+  transform: translateY(-2px);
+}
+
+.modern-tab-bar ion-tab-button ion-icon {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+.modern-tab-bar ion-tab-button ion-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: none;
+}
+
+/* Global Button Styles */
+ion-button {
+  --border-radius: 12px;
+  --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  font-weight: 600;
+  text-transform: none;
+  transition: all 0.3s ease;
+}
+
+ion-button:hover {
+  transform: translateY(-2px);
+  --box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Card Styles */
+ion-card {
+  --border-radius: 16px;
+  --box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  margin: 16px;
+  transition: all 0.3s ease;
+}
+
+ion-card:hover {
+  transform: translateY(-5px);
+  --box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Input Styles */
+ion-input, ion-textarea {
+  --color: #333;
+  --placeholder-color: #999;
+  font-weight: 500;
+}
+
+/* Toast Styles */
+ion-toast {
+  --border-radius: 12px;
+  --box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+}
+
+/* Alert Styles */
+ion-alert {
+  --border-radius: 16px;
+  --box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Modal Styles */
+ion-modal {
+  --border-radius: 16px 16px 0 0;
+  --box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Loading Spinner */
+ion-spinner {
+  --color: #1976d2;
+}
+
+/* Toolbar Styles */
+ion-toolbar {
+  --border-color: transparent;
+  --background: linear-gradient(135deg, #1976d2, #7b1fa2);
+  --color: white;
+}
+
+ion-title {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Datetime Styles */
+ion-datetime {
+  --background: white;
+  --border-radius: 12px;
+  font-weight: 600;
+  --ion-text-color: #000000;
+  --ion-text-color-rgb: 0, 0, 0;
+}
+
+/* FORZAR números completamente negros en TODOS los calendarios */
+ion-datetime *,
+ion-datetime button,
+ion-datetime .calendar-day,
+ion-datetime .calendar-day button,
+ion-datetime .calendar-day-button,
+ion-datetime .datetime-text,
+ion-datetime .datetime-button,
+ion-datetime .datetime-button-inner,
+ion-datetime .wheel-item,
+ion-datetime .picker-item,
+ion-datetime .picker-item-active,
+ion-datetime .calendar-month-year,
+ion-datetime .calendar-weekday,
+ion-datetime .calendar-month,
+ion-datetime .calendar-year,
+ion-modal ion-datetime *,
+ion-modal ion-datetime button,
+ion-modal ion-datetime .calendar-day,
+ion-modal ion-datetime .calendar-day button {
+  color: #000000 !important;
+  font-weight: 900 !important;
+  font-size: 1.1rem !important;
+  text-shadow: none !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+
+/* Excepciones para elementos seleccionados */
+ion-datetime .calendar-day-today,
+ion-modal ion-datetime .calendar-day-today {
+  color: #1976d2 !important;
+  font-weight: 900 !important;
+  background-color: rgba(25, 118, 210, 0.15) !important;
+  -webkit-text-fill-color: #1976d2 !important;
+}
+
+ion-datetime .calendar-day-active,
+ion-datetime .calendar-day.calendar-day-active,
+ion-modal ion-datetime .calendar-day-active,
+ion-modal ion-datetime .calendar-day.calendar-day-active {
+  color: #ffffff !important;
+  background-color: #1976d2 !important;
+  font-weight: 900 !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Headers del calendario también negros */
+ion-datetime .calendar-header,
+ion-datetime .datetime-header,
+ion-modal ion-datetime .calendar-header,
+ion-modal ion-datetime .datetime-header {
+  color: #000000 !important;
+  font-weight: bold !important;
+}
+
+/* Custom Ripple Effect */
+.ripple-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-effect::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.ripple-effect:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Utility Classes */
+.text-bold {
+  font-weight: bold;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #1976d2, #7b1fa2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  ion-card {
+    margin: 12px;
+  }
+  
+  .modern-tab-bar ion-tab-button ion-icon {
+    font-size: 1.2rem;
+  }
+  
+  .modern-tab-bar ion-tab-button ion-label {
+    font-size: 0.7rem;
+  }
+}

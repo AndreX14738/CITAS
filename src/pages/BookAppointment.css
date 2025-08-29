@@ -1,0 +1,357 @@
+/* Contenido principal */
+.book-content {
+  --background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+  background: var(--background);
+  min-height: 100vh;
+}
+
+.book-container {
+  padding: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Sección del encabezado */
+.header-section {
+  text-align: center;
+  margin-bottom: 2rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 0.5rem 0;
+  background: linear-gradient(135deg, #1976d2, #7b1fa2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Tarjeta del formulario */
+.form-card {
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: slideInUp 0.8s ease-out;
+  margin-bottom: 2rem;
+}
+
+/* Secciones del formulario */
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.section-icon {
+  font-size: 1.3rem;
+  color: #1976d2;
+  margin-right: 0.5rem;
+}
+
+/* Items de selección */
+.select-item {
+  border-radius: 12px;
+  background: rgba(25, 118, 210, 0.05);
+  border: 2px solid rgba(25, 118, 210, 0.2);
+  margin-bottom: 0.5rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.select-item:hover {
+  background: rgba(25, 118, 210, 0.1);
+  border-color: #1976d2;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(25, 118, 210, 0.2);
+}
+
+.select-label {
+  padding: 0.5rem 0;
+}
+
+.selected-text {
+  font-weight: bold;
+  color: #1976d2;
+  font-size: 1.1rem;
+}
+
+.placeholder-text {
+  color: #999;
+  font-style: italic;
+}
+
+.select-icon {
+  color: #1976d2;
+  font-size: 1.2rem;
+}
+
+/* Campo de texto */
+.textarea-item {
+  border-radius: 12px;
+  background: rgba(25, 118, 210, 0.05);
+  border: 2px solid rgba(25, 118, 210, 0.2);
+  transition: all 0.3s ease;
+}
+
+.textarea-item:hover,
+.textarea-item.item-has-focus {
+  background: rgba(25, 118, 210, 0.1);
+  border-color: #1976d2;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(25, 118, 210, 0.2);
+}
+
+.custom-textarea {
+  font-weight: 500;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Botón de guardar */
+.save-button {
+  margin-top: 2rem;
+  height: 56px;
+  border-radius: 28px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: none;
+  box-shadow: 0 8px 25px rgba(76, 175, 80, 0.4);
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #4caf50, #8bc34a);
+  border: none;
+}
+
+.save-button:hover:not([disabled]) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(76, 175, 80, 0.6);
+}
+
+.save-button:active:not([disabled]) {
+  transform: translateY(-1px);
+}
+
+.save-button[disabled] {
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+.button-spinner {
+  margin-right: 0.5rem;
+}
+
+/* Calendario personalizado */
+.custom-datetime {
+  padding: 20px;
+}
+
+.custom-datetime ion-datetime {
+  --ion-color-primary: #1976d2;
+  font-weight: bold;
+  --ion-text-color: #000000;
+  --ion-text-color-rgb: 0, 0, 0;
+}
+
+/* Forzar números del calendario completamente negros */
+.custom-datetime ion-datetime .calendar-day,
+.custom-datetime ion-datetime .calendar-day button,
+.custom-datetime ion-datetime .calendar-day-button,
+.custom-datetime ion-datetime button,
+.custom-datetime ion-datetime .datetime-text,
+.custom-datetime ion-datetime .datetime-button,
+.custom-datetime ion-datetime .datetime-button-inner,
+.custom-datetime ion-datetime .wheel-item,
+.custom-datetime ion-datetime .picker-item,
+ion-datetime .calendar-day,
+ion-datetime .calendar-day button,
+ion-datetime .calendar-day-button,
+ion-datetime button,
+ion-datetime .datetime-text,
+ion-datetime .datetime-button,
+ion-datetime .datetime-button-inner,
+ion-datetime .wheel-item,
+ion-datetime .picker-item {
+  color: #000000 !important;
+  font-weight: 900 !important;
+  font-size: 1.1rem !important;
+  text-shadow: none !important;
+  opacity: 1 !important;
+}
+
+/* Días específicos */
+.custom-datetime ion-datetime .calendar-day-today,
+ion-datetime .calendar-day-today {
+  color: #1976d2 !important;
+  font-weight: 900 !important;
+  background-color: rgba(25, 118, 210, 0.1) !important;
+}
+
+.custom-datetime ion-datetime .calendar-day-active,
+ion-datetime .calendar-day-active {
+  color: #ffffff !important;
+  background-color: #1976d2 !important;
+  font-weight: 900 !important;
+}
+
+/* Headers y labels del calendario */
+.custom-datetime ion-datetime .calendar-month-year,
+.custom-datetime ion-datetime .calendar-weekday,
+.custom-datetime ion-datetime .calendar-month,
+.custom-datetime ion-datetime .calendar-year,
+ion-datetime .calendar-month-year,
+ion-datetime .calendar-weekday,
+ion-datetime .calendar-month,
+ion-datetime .calendar-year {
+  color: #000000 !important;
+  font-weight: bold !important;
+}
+
+/* Grid de horarios */
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.time-button {
+  height: 50px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  text-transform: none;
+  color: #000000;
+  --color: #000000;
+  border: 2px solid #1976d2;
+}
+
+.time-button strong {
+  color: #000000;
+  font-weight: 900;
+  font-size: 1.3rem;
+}
+
+.time-button[fill="solid"] {
+  --color: #ffffff;
+  background: #1976d2;
+}
+
+.time-button[fill="solid"] strong {
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.time-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(25, 118, 210, 0.3);
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .book-container {
+    padding: 15px;
+  }
+  
+  .page-title {
+    font-size: 1.8rem;
+  }
+  
+  .section-title {
+    font-size: 1.1rem;
+  }
+  
+  .time-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 12px;
+    padding: 15px;
+  }
+  
+  .time-button {
+    height: 45px;
+    font-size: 1rem;
+  }
+}
+
+/* Tema oscuro */
+@media (prefers-color-scheme: dark) {
+  .book-content {
+    --background: linear-gradient(135deg, #1a1a1a 0%, #2d1b3d 100%);
+  }
+  
+  .form-card {
+    background: rgba(30, 30, 30, 0.95);
+  }
+  
+  .page-title,
+  .section-title {
+    color: #fff;
+  }
+  
+  .page-subtitle {
+    color: #ccc;
+  }
+  
+  .select-item,
+  .textarea-item {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  .select-item:hover,
+  .textarea-item:hover,
+  .textarea-item.item-has-focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #1976d2;
+  }
+  
+  .custom-textarea {
+    color: #fff;
+  }
+  
+  .placeholder-text {
+    color: #666;
+  }
+}
